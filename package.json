@@ -14,10 +14,11 @@
   },
   "lint-staged": {
     "**/*.{js,ts,jsx,tsx,json,css,md,yml,yaml,mjs}": [
-      "prettier --write"
+      "prettier . --write"
     ],
     "**/*.ts": [
-      "tsc --noEmit && eslint --fix"
+      "tsc --noEmit",
+      "eslint --fix"
     ]
   },
   "devDependencies": {
