@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "strict": true,
+    "baseUrl": "./framework"
+  },
+  "include": ["framework/**/*", "tests/**/*"],
+  "files": ["playwright.config.ts"]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "ui-automation-template",
+  "version": "1.0.0",
+  "description": "Template for UI Automation with Playwright",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "format": "prettier . --write",
+    "report": "playwright show-report",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "**/*.{js,ts,jsx,tsx,json,css,md,yml,yaml,mjs}": [
+      "prettier --write"
+    ],
+    "**/*.ts": [
+      "tsc --noEmit && eslint --fix"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.10.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "prettier": "3.7.4",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.49.0"
+  }
+}
