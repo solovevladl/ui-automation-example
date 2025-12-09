@@ -1,16 +1,16 @@
 {
-  "name": "ui-automation-template",
+  "name": "ui-automation-example",
   "version": "1.0.0",
-  "description": "Template for UI Automation with Playwright",
+  "description": "Example UI Automation with Playwright",
   "license": "ISC",
-  "author": "",
+  "author": "Vlad Solovev",
   "type": "commonjs",
-  "main": "index.js",
   "scripts": {
-    "test": "playwright test",
+    "prepare": "husky",
     "format": "prettier . --write",
-    "report": "playwright show-report",
-    "prepare": "husky"
+    "lint": "tsc --noEmit && eslint --fix",
+    "test": "playwright test",
+    "report": "playwright show-report"
   },
   "lint-staged": {
     "**/*.{js,ts,jsx,tsx,json,css,md,yml,yaml,mjs}": [
